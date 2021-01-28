@@ -1,8 +1,3 @@
-Welcome to the Group-14-Web-Project wiki!
-
-## **Description**
-
-
 ## **Install and Setup**
 Clone or download the project from github
 
