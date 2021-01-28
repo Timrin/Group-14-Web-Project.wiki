@@ -29,12 +29,13 @@ The pom.xml for the backend project has not been setup to generate an executable
 
 
 ### **Run frontend**
-The frontend site has to be hosted at localhost:8000. This can be done by running a simple local HTTP server. Follow [this guide.] 
-
-(https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#running_a_simple_local_http_server "Mozilla simple HTTP server guide")
+The frontend site has to be hosted at localhost:8000. This can be done by running a simple local HTTP server. 
 
 It is important to run the start command in the right directory in the project e.g:
 
 C:\IdeaProjects\Group-14-Web-Project\frontend > python -m http.server 
 
 Note the start command (python -m http.server) may vary depending your python version. 
+
+Follow the guide below to see which start command you may need.
+(https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#running_a_simple_local_http_server "Mozilla simple HTTP server guide")
