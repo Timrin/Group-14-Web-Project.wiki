@@ -38,4 +38,5 @@ C:\IdeaProjects\Group-14-Web-Project\frontend > python -m http.server
 Note the start command (python -m http.server) may vary depending your python version. 
 
 Follow the guide below to see which start command you may need.
+
 (https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#running_a_simple_local_http_server 
